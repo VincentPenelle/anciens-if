@@ -4,8 +4,10 @@ title: Promo 2020-2022
 
 ## Benjamin Moro
 
-* 2022 : stage à l'[ONERA](https://www.onera.fr/fr) à Toulouse sur la [vérification automatique de systèmes distribués](https://w3.onera.fr/stages/sites/w3.onera.fr.stages/files/dtis-2022-47.pdf).
-* 2022 - ... : ingénieur consultant chez [Alten](https://www.alten.fr/) dans les méthodes formelles (et particulièrement la méthode B). L'objectif est de travailler sur l'ensemble de l'aspect sûreté d'un nouveau système [CBTC](https://fr.wikipedia.org/wiki/Communication_based_train_control) (le système gérant la plupart des métros automatiques).
+* 2022 : stage à l'[ONERA](https://www.onera.fr/fr) à Toulouse sur la vérification automatique de systèmes distribués.
+* 2022 - 2024 : ingénieur consultant chez [Alten](https://www.alten.fr/) dans les méthodes formelles (et particulièrement la méthode B). L'objectif est de travailler sur l'ensemble de l'aspect sûreté d'un nouveau système [CBTC](https://fr.wikipedia.org/wiki/Communication_based_train_control) (le système gérant la plupart des métros automatiques).
+* 2024 - 2026 : ingénieur méthodes formelles chez [Serma Safety and Security]([https://www.alten.fr/](https://www.serma-safety-security.com/methodes-formelles/). Activités de validation système (des tests par des scénarios avec un simulateur). Toujours sur un système CBTC, un peu de model checking pour la vérification de la partie sol.
+* 2026 - ... : ingénieur conception signalisation ferroviaire chez [SNCF Réseau](https://www.sncf-reseau.com/fr). L'objectif est de mettre en place une vérification formelle (via du model checking) d'un ensemble de propriétés de sécurité. Cette vérification sera faite sur les nouveaux principes de signalisation ferroviaire créés pour les poste d'aiguillage [ARGOS](https://www.sncf-reseau.com/fr/a/argos-place-signalisation-nouvelle-generation) (un principe décrit le fonctionnement théorique d'un composant ou d'une fonction qui sera derrière utilisée pour la création des postes physiques).
 
 ## Théo Hollender
 
