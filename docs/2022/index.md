@@ -23,6 +23,8 @@ title: Promo 2020-2022
 ## Kévin Elie
 
 * 2022 : Stage à [Gertrude SAEM](http://www.gertrude.fr/) dans le développement de systèmes de feux de signalisation intelligents.
+* 2023 : Ingénieur développeur C/C++ à [Gertrude SAEM](http://www.gertrude.fr/)
+* 2026 - ... : Interruption carrière informatique. Alternant chauffagiste à [AMT](https://www.amt33.fr)
 
 ## Jean Crabos
 
