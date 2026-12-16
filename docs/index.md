@@ -10,6 +10,7 @@ Les adresses de contact n’apparaissent pas ici (pour éviter les spambots). Co
 
 ## Les promos
 
+* [2025-2026](2027/index.md)
 * [2024-2026](2026/index.md)
 * [2023-2025](2025/index.md)
 * [2022-2024](2024/index.md)
