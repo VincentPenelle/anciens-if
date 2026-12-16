@@ -60,6 +60,7 @@ Numérique](https://www.numerique.gouv.fr/dinum/). [TJM 650€ / full remote /
 * 2022: Stage de M1 à Rokken (start-up) au Japon. Optimisation CPU et GPU pour un programme de visualisation 3D d'assistance aux opérations chirurgicales.
 * 2023: Stage de M2 au [LaBRI](https://www.labri.fr/) en théorie des graphes (les graphes universels isométriques). Tuteurs de stage: François DROSS et Cyril GAVOILLE. 
 * 2023-2026: Thèse au [LaBRI](https://www.labri.fr/) en théorie des graphes dans la continuité du dernier stage, avec pour thème: les graphes universels isométriques et leur variantes. Directeur de thèse: François DROSS. Financement: Bourse blanche (EDMI).
+* 2026: ATER à l'ENSEIRB-MATEMCA en filière Informatique.
 
 ## Natacha Javerzat
 
