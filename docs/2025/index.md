@@ -19,3 +19,5 @@ title: Promo 2023-2025
 ## Julien Silva Lages
 
 * 2025 : Stage M2 à [Serma](https://www.serma-safety-security.com/) Thème : Vérification de certification Critères Communs à l'aide du model checking (Spin).
+* 2025-2026 : Manutentionnaire Chez DBV bordeaux destockage
+* 2026: Professeur particulier Collège/Lycée
