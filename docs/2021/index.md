@@ -5,7 +5,8 @@ title: Promo 2019-2021
 ## Abderrhamane Faiz
 
 * 2021: stage à [EasyMile](https://easymile.com/), une entreprise à Toulouse, il s'agit d'un stage d'analyse statique d'une composante de véhicules autonomes
-* 2021-? : CDI à [Ausy Toulouse](https://www.ausy.fr/fr), en tant qu'ingénieur en méthodes formelles : analyses statiques du code pour la compagnie Airbus
+* 2021-2026 : CDI à [Ausy Toulouse](https://www.ausy.fr/fr) devenue [Randstad Digital](https://www.randstaddigital.fr/), Activités d'analyse statique et de qualification d'outils avioniques.
+* 2026-?: CDI à [TrustInSoft](https://www.trust-in-soft.com/) en tant qu'analyste de code C, C++ et Rust.
 
 ## Sarah Larroze-Jardine
 
