@@ -18,6 +18,12 @@ title: Promo 2023-2025
 
 ## Julien Silva Lages
 
-* 2025 : Stage M2 à [Serma](https://www.serma-safety-security.com/) Thème : Vérification de certification Critères Communs à l'aide du model checking (Spin).
+* 2025 : Stage M2 à [Serma](https://www.serma-safety-security.com/). Thème : Vérification de certification Critères Communs à l'aide du model checking (Spin).
 * 2025-2026 : Manutentionnaire Chez DBV bordeaux destockage
-* 2026: Professeur particulier Collège/Lycée
+* 2026 : Professeur particulier Collège/Lycée
+
+## Sylvain Chiron
+
+* 2023 : Stage L3 au [LaBRI](https://www.labri.fr/). Encadrant : [Cyril Gavoille](https://dept-info.labri.fr/~gavoille/). Sujet : Mise en place des opérations et notamment l'inversion de graphes lignes dans [GenGraph](https://github.com/gavoille/gengraph).
+* 2024 : Stage M1 au [LORIA](https://www.loria.fr/). Encadrant : [Dominique Larchey-Wendling](https://members.loria.fr/DLarchey/files/). Sujet : Développement de preuves sur la logique Bunched Implication (BI) en Coq.
+* 2025 : Stage M2 au [CEA List](https://list.cea.fr). Encadrants : Valentin Perrelle et David Bühler. Sujet : Développement d'une heuristique pour le partitionnement par branches de code dans [Frama-C/Eva](https://frama-c.com/fc-plugins/eva.html).
