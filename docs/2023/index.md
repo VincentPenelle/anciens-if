@@ -8,45 +8,42 @@ title: Promo 2021-2023
 * 2023 : Stage M2 au [LaBRI](https://www.labri.fr/). Tuteurs : [Antoine Rollet](https://www.labri.fr/perso/rollet/) et [Omer Nguena](https://uqo.ca/profil/ngueom01). Sujet : Graphes temporels/dynamiques, model checking et réseaux de neurones.
 * 2023 - 2026 : Thèse. Sujet : Méthodes formelles pour la conception de systèmes robotiques robustes. Lieux : [LaBRI](https://www.labri.fr/), [ONERA](https://www.onera.fr/fr). Encadrants : David Doose, [Olivier Ly](https://www.labri.fr/perso/ly/), [Frédéric Herbreteau](https://www.labri.fr/perso/herbrete/)
 
-## [Émile Rolley](https://github.com/EmileRolley)
+## [Émile Rolley](https://emile-rolley.com)
 
 - 2022 : Stage M1 dans l'équipe [PROSECCO](https://team.inria.fr/prosecco/)
-(INRIA Paris) dans le cadre du projet [Catala](https://catala-lang.org/), un
-DSL pour l'implémentation correcte de la loi en code. 
-    - Implémentation d'un outils de visualisation et de la trace d'exécution d'un
-    programme Catala.
-    - Extension du compilateur pour automatiser la génération de simulateurs
-    web à partir d'un programme Catala.
+  (INRIA Paris) dans le cadre du projet [Catala](https://catala-lang.org/), un
+  DSL pour l'implémentation correcte de la loi en code.
 - 2022 - 2024 : Mission freelance sur le projet [Nos Gestes
-Climat](https://nosgestesclimat.fr), le calculateur d'empreinte carbone
-individuelle de l'[Agence de la transition écologique](https://ademe.fr)
-(ADEME), développé au sein de l'[Accélérateur de la
-transition](https://beta.gouv.fr/startups/?incubateur=ademe). [TJM 400€ /
-full remote / 3-4j semaine]
-    - Implémentation et maintenance de l'outillage du [modèle de
-    calcul](https://github.com/incubateur-ademe/nosgestesclimat).
-    - Implémentation d'[outils](https://github.com/publicodes/tools) pour 
-    [Publicodes](https://publi.codes/), le langage dans lequel est implémenté
-    le modèle de calcul. Notamment en ajoutant une passe de _constant folding_
-    et d'un système d'import. 
-    - Internationalisation du site et du modèle de calcul.
-
+  Climat](https://nosgestesclimat.fr), le calculateur d'empreinte carbone
+  individuelle de l'[Agence de la transition écologique](https://ademe.fr)
+  (ADEME), développé au sein de l'[Accélérateur de la
+  transition](https://beta.gouv.fr/startups/?incubateur=ademe). [TJM 400€ /
+  full remote / 3-4j semaine]
 - 2023 - 2024 : Mission freelance sur le projet
-[Catala](https://catala-lang.org/). Mission financée par le [Pôle logiciels
-libres](https://www.etalab.gouv.fr/accompagnement-logiciels-libres/) de la
-[Direction Interministérielle du
-Numérique](https://www.numerique.gouv.fr/dinum/). [TJM 650€ / full remote /
-2j semaine]
-    - Implémentation d'un [prototype](https://code.gouv.fr/demos/catala/) sur
-    la génération automatisée, individuelle et intelligible d'explications de
-    calculs effectués par un algorithme public. Le résultat du travail est
-    disponible dans ce [rapport de
-    recherche](https://inria.hal.science/hal-04391612).
+  [Catala](https://catala-lang.org/). Mission financée par le [Pôle logiciels
+  libres](https://www.etalab.gouv.fr/accompagnement-logiciels-libres/) de la
+  [Direction Interministérielle du
+  Numérique](https://www.numerique.gouv.fr/dinum/). [TJM 650€ / full remote /
+  2j semaine]
+- 2024 - 2025 : Mission freelance sur le projet
+  [_J'agis_](https://beta.gouv.fr/startups/france.nation.verte.agir.html), une
+  expérimentation du
+  [SGPE](https://www.info.gouv.fr/grand-dossier/la-planification-ecologique/le-secretariat-general-a-la-planification-ecologique)
+  et l'[ADEME](https://ademe.fr), pour rergouper au sein d'une même application
+  plusieurs services et contenus personnalisés pour aider les citoyen·nes à
+  passer à l'action et réduire leur impact environnemental. [TJM 550€ / full
+  remote / 3-4j semaine]
+- 2025 : Co-fondateur de la Scop [Calinou](https://calinou.coop), une
+  coopérative de développeur·ses spécialisé·es dans la conception de
+  simulateurs web sur-mesure basés sur des domaines métiers complexes. A côté
+  de notre [activité de prestations](https://calinou.coop/realisations), nous
+  portons le développement du langage de programmation
+  [Publicodes](https://publi.codes/). [CDI 2 750€ net / full remote]
 
-> Je travail exclusivement sur des projets open-source, tout ce que je fait est
-> donc disponible sur [GitHub](https://github.com/EmileRolley).
-> A noter également que j'ai choisi de ne pas poursuivre en M2, je suis donc
-> pas diplômé de l'Université de Bordeaux.
+> Je travaille quasi exclusivement sur des projets open-source, la plupart de
+> mon travail est donc disponible sur [GitHub](https://github.com/EmileRolley).
+> À noter que j’ai choisi de ne pas poursuivre en M2, je ne suis donc
+> pas diplômé de l’Université de Bordeaux.
 
 ## [Romain Delpy](https://www.labri.fr/perso/rdelpy/index.html)
 
