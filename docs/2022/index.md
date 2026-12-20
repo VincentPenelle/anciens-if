@@ -32,5 +32,7 @@ title: Promo 2020-2022
 
 ## [Pierre-Antoine Rouby](https://parouby.fr/)
 
-* 2021 : Stage M1 a l'[Inria Bordeaux Sud-Ouest](https://www.inria.fr/fr/centre-inria-de-luniversite-de-bordeaux) avec [Emmanuelle Saillard](http://emmanuellesaillard.fr/) sur le portage de [PARCOACH](https://github.com/parcoach/parcoach) sur LLVM-12. 
+* 2021 : Stage M1 a l'[Inria Bordeaux Sud-Ouest](https://www.inria.fr/fr/centre-inria-de-luniversite-de-bordeaux) avec [Emmanuelle Saillard](http://emmanuellesaillard.fr/) sur le portage de [PARCOACH](https://github.com/parcoach/parcoach) sur LLVM-12.
 * 2022 : Stage M2 a l'[Inria Bordeaux Sud-Ouest](https://www.inria.fr/fr/centre-inria-de-luniversite-de-bordeaux) avec [Emmanuelle Saillard](http://emmanuellesaillard.fr/) et [Martin Quinson](https://people.irisa.fr/Martin.Quinson/) sur l'extention de [MBI](https://gitlab.com/MpiBugsInitiative) pour les erreurs hazards.
+* 2023 - 2024 : Ingénieur d'étude à l'[INRAE Lyon](https://www.inrae.fr/centres/lyon-grenoble-auvergne-rhone-alpes). Développement de [Pamhyr2](https://gitlab.com/pamhyr/pamhyr2) [[1](https://doi.org/10.1007/978-981-97-4076-5_33)], interface graphique libre et open source pour des codes de modélisation hydraulique et sédimentaire de rivière en 1D.
+* 2025 - ... : Ingénieur logiciel freelance. Je travaille notamment en lien avec de la recherche en environnement ([INRAE Lyon](https://www.inrae.fr/centres/lyon-grenoble-auvergne-rhone-alpes) et la [CNR](https://www.cnr.tm.fr/)) sur des projets *open source*. (*Je cumule mon activité de développeur freelance avec des activités occasionnelles dans le domaine agricole, comme ouvrier agricole en maraichage bio.*)
